@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nvidia Chief Seen as Target of Chinese Spy Plot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,700;1,8..60,700;1,8..60,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  사용법
+  1. 기사에서 텍스트를 복사해 아래 주석 표시된 곳에 붙여넣기
+  2. 사진은 images/ 폴더에 넣고 <div class="slot ..."> 를 <img src="images/파일명.jpg" alt="..."> 로 교체
+  3. 문단이 더 필요하면 <p>…</p> 를 복제, 소제목은 <h2>
+  figure 클래스: inline(본문 폭) / wide(1000px) / full(화면 끝까지)
+-->
+
+
+<!-- 오프닝 : 왼쪽 로고+제목 / 오른쪽 스크롤 스크럽 영상. style="height"로 섹션 길이(=재생 속도) 조절 -->
+<section class="scrub opening" style="height:500vh" aria-label="Opening">
+  <div class="scrub-stage">
+    <div class="opening-left">
+      <div class="masthead"><img src="images/nyt-logo.png" alt="The New York Times"></div>
+      <header class="article-header centered">
+        <p class="kicker">Times Exclusive</p>
+        <h1 class="headline">Nvidia Chief Seen as<br>Target of Chinese Spy Plot</h1>
+        <p class="dek">A Chinese businesswoman who had a close relationship with <br>Jensen Huang was found to be passing intelligence to Beijing. <br>President Trump was briefed and took no action.</p>
+      </header>
+      <p class="scrub-hint">Scroll</p>
+    </div>
+    <div class="opening-right">
+      <video class="scrub-video" src="images/chip-vertical.mp4" muted playsinline preload="auto"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 모바일 전용 : 오프닝 영상 아래 부제 -->
+<div class="mobile-dek"><p class="dek">A Chinese businesswoman who had a close relationship with Jensen Huang was found to be passing intelligence to Beijing. President Trump was briefed and took no action.</p></div>
+
+<!-- 상단 바 : 오프닝 영상이 끝난 뒤부터 고정 -->
+<header class="topbar">
+  <div class="topbar-in">
+    <span class="section">Politics</span>
+    <a class="src" href="https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html">Original article ↗</a>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<article>
+
+  <div class="article-body">
+    <div class="meta">
+      <p class="byline">By <span class="name">Jonathan Swan</span>, <span class="name">Maggie Haberman</span>, <span class="name">Ana Swanson</span>, <span class="name">Paul Mozur</span>, <span class="name">Tripp Mickle</span> and <span class="name">Julian E. Barnes</span></p>
+      <time class="dateline" datetime="2026-10-29">Oct. 29, 2026</time>
+    </div>
+  </div>
+
+  <!-- 고정 스크럽 : 세 일러스트가 한 블록에 함께 보임
+       빨강 밑줄 + 초록 동그라미 + 파랑 밑줄이 동시에 그려지고 → Alice, Jensen, Trump 세 영상이 동시에 시작해서 동시에 끝남 (모두 data-group 0)
+       style="--len"으로 멈춰있는 스크롤 길이(=재생 속도) 조절 -->
+  <section class="scrub pin trio" style="--len:400vh" data-video-start="0.42" aria-label="Alice Huang, Jensen Huang and Donald Trump">
+    <div class="scrub-stage">
+      <div class="article-body">
+        <p>American spy agencies had gathered striking intelligence.</p>
+        <figure class="aside" data-group="0" data-annot="underline" data-for="m-alice">
+          <video src="images/alice-huang.mp4" muted playsinline preload="auto"></video>
+        </figure>
+        <p>A top executive at a Singapore-based data center company was under scrutiny for possibly steering advanced Nvidia A.I. chips to China. And now American officials had concluded that she was a <span class="mark-target" id="m-alice">Chinese intelligence asset</span>, funneling information to Beijing.</p>
+        <p>But what came next was even more alarming. Surveillance of the executive, Alice Huang or Huang Le, a Chinese citizen, revealed that she had developed a close relationship with Jensen Huang, Nvidia’s chief executive.</p>
+        <figure class="aside left" data-group="0" data-annot="circle" data-for="m-jensen">
+          <video src="images/jensen-huang.mp4" muted playsinline preload="auto"></video>
+        </figure>
+        <figure class="aside right blue" data-group="0" data-annot="underline" data-for="m-trump">
+          <video src="images/donald-trump.mp4" muted playsinline preload="auto"></video>
+        </figure>
+        <p>For years, Washington has worked to deny China the technology needed to match or surpass the United States in the intense global competition for superiority in artificial intelligence. The discovery that Beijing was getting reports from someone with direct access to Mr. Huang, <span class="mark-target" id="m-jensen">one of the most powerful figures in the A.I.</span> revolution as well as <a class="link" href="https://www.nytimes.com/2025/11/19/technology/trump-nvidia-jensen-huang.html" target="_blank" rel="noopener">an influential ally</a> of <span class="mark-target" id="m-trump">President Trump</span>’s, set off alarms at the White House.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="article-body">
+    <p>Roughly a year ago, Mr. Trump was briefed about the intelligence findings, which have not been previously reported, and chose not to do anything with the information. Mr. Trump has been wary of disrupting Nvidia’s chip sales, which are helping to drive the economy and the stock market, and of further complicating the trading relationship with China.</p>
+    <p>This account is based on interviews with people briefed on the surveillance, who spoke on the condition of anonymity because the findings are drawn from classified intelligence, as well as other officials and industry executives and analysts.</p>
+    <p>American officials already suspected that Ms. Huang was helping China evade constraints on its ability to gain access to advanced A.I. chips.</p>
+    <p>But the revelation that she was feeding information directly to Beijing raised more troubling possibilities, including that Ms. Huang had insights into Mr. Trump’s thinking on an issue of vital importance to both nations, one likely to come up when the president visits China next month. And it left questions about whether she could be gleaning information about Nvidia, which as much as any company accounts for the lead the United States has maintained in developing cutting-edge A.I. models.</p>
+    <p>Mr. Huang has not received a defensive briefing, warnings sometimes given to Americans who are being targeted by foreign intelligence services, people briefed on the surveillance said.</p>
+    <p>The surveillance of Ms. Huang continues, they said, and companies that have been affiliated with her continued this year to purchase Nvidia chips.</p>
+    <p>Nvidia said the company that employed Ms. Huang, Megaspeed, was like any other regional customer and that it had previously investigated and debunked claims the Singaporean company was smuggling chips to China. John Rizzo, a spokesman for Nvidia, said: “Jensen’s interactions with Ms. Huang are not unusual or unexpected. Meetings with customers are part of a C.E.O.’s job; Jensen talks with thousands of customer executives every year.”</p>
+    <p>Nvidia is “confident that if the U.S. government believes that any person is a threat to American industry, it would let us know,” Mr. Rizzo said. Customers like Megaspeed, he added, “receive ordinary business information — not sensitive Nvidia trade secrets — and zero information relevant to national security.”</p>
+    <p>The White House, the C.I.A. and the National Security Agency all declined to comment. In a statement to The New York Times, Megaspeed said that its “current leadership” takes the matter “extremely seriously and is committed to getting to the facts behind these allegations.” It added that “outside counsel has been retained to conduct a thorough internal investigation and has notified the U.S. government that we are fully committed to cooperating.”</p>
+    <p>Megaspeed later added in a statement that it “cannot respond to a media trial and welcomes formal, evidence-based investigation.”</p>
+    <p>Ms. Huang did not respond to requests for comment. It is not clear how closely she is still connected to Megaspeed. A person familiar with Megaspeed’s operations said that Ms. Huang had become less active in the company in the wake of the American investigations.</p>
+    <p>Asked about the American conclusion that Ms. Huang has been collecting intelligence on behalf of Beijing, Liu Chang, the spokesman for the Chinese Embassy in Washington, said the United States was pursuing a campaign of “groundless smears and slanders” against China.</p>
+    <p>When Mr. Trump was initially briefed on the intelligence last year, U.S. officials did not believe the Nvidia executive knew that Ms. Huang was gathering information for the Chinese. It is unclear whether intelligence officials have since updated their assessment, but some senior officials inside the Trump administration doubt that Mr. Huang could have remained unaware of what they had concluded was her intelligence-gathering role for China.</p>
+    <p>Questions about whether Megaspeed was providing A.I. chips to China became public through <span class="link">articles published last year by The New York Times</span> and <span class="link">Bloomberg News</span>.</p>
+    <p>Mr. Huang has successfully lobbied the administration during Mr. Trump’s second term to loosen regulations on artificial intelligence companies and roll back tighter restrictions on the sales of Nvidia’s chips to China. He also negotiated a deal with Mr. Trump that allowed the U.S. government to take a 25 percent stake of certain Nvidia chips that the government allows to be sold to China.</p>
+    <p>The close relationship between the president and Mr. Huang has impeded efforts to clamp down on Nvidia’s chip sales abroad, current and former U.S. officials said. They described some investigations and proposed trade sanctions involving China or Nvidia as having ground to a halt within the Commerce Department, the agency in charge of regulating chip exports.</p>
+    <p>Nvidia has said that it complies with the law and that there is no evidence of its chips being smuggled to China. Mr. Rizzo said China’s government has “blocked U.S. AI chips, protecting its own industry.”</p>
+    <p>Many questions about the situation remain unanswered, at least publicly.</p>
+    <p>It is unclear whether concerns about protecting the surveillance played a role in the decision not to inform Mr. Huang. Telling him could have alerted Ms. Huang that she was being watched, which is a common reason intelligence officials hesitate to give defensive briefings.</p>
+    <p>It could not be determined which intelligence agency or agencies have been involved in monitoring Ms. Huang, or what prompted them to start. It is also not clear under what circumstances Ms. Huang began gathering information for Beijing, what information she passed along or its value to China.</p>
+    <p>The previous reporting about Ms. Huang by The Times described her meteoric and somewhat mysterious rise. A Chinese businesswoman and investor, she eventually became a top official with Megaspeed, which the Commerce Department, toward the end of the Biden administration, began to suspect was helping China evade U.S. prohibitions and gain access to the computing power of Nvidia chips.</p>
+
+    <p>The U.S. government has been investigating Megaspeed since late 2024, when a Commerce Department official visited its data center in Malaysia and found the site to be suspicious. The Nvidia equipment was still packed in boxes, suggesting it was being shipped in or out rather than installed there.</p>
+    <p>Singapore has conducted its own investigation into Megaspeed. In 2025, Singaporean authorities brought Ms. Huang in for questioning, but subsequently released her.</p>
+    <p>The Commerce Department investigation into Megaspeed was handed over this year to the Justice Department, administration officials said.</p>
+    <p>While the U.S. government has <span class="link">restricted companies</span> from exporting the most advanced Nvidia chips into China since 2022, some firms have been found to <span class="link">illegally smuggle them</span> over the Chinese border. Other companies have legally set up businesses that buy large numbers of chips to build data centers in Southeast Asia that serve Chinese firms.</p>
+    <p>Some U.S. officials and lawmakers consider this to be a problematic loophole, and the Biden administration restricted this practice. Mr. Trump rolled back those rules. The administration is weighing whether to tighten them again.</p>
+    <p>Megaspeed is among the firms in Southeast Asia that buy chips to build data centers and then rent their computing power to companies in China.</p>
+    <p>Megaspeed is essentially a middle man. It has bought Nvidia chips <span class="link">from the American arm of Inspur</span>, a Chinese server maker. The U.S. has blacklisted Inspur’s parent company for funneling technology to the Chinese military, though the U.S. firm remains free of sanctions.</p>
+    <p>Megaspeed has then provided that computing power to Alibaba and other Chinese companies. U.S. officials believe the firm is one piece of a sprawling international effort by Chinese companies to access the chips needed to build and run A.I. Investigators suspect that some Nvidia chips acquired by Megaspeed are also finding their way illegally into China.</p>
+    <p>Megaspeed’s sister company in Malaysia bought at least $4.8 billion worth of advanced A.I. equipment containing Nvidia chips and technology between June 2024 and February 2026, according to trade records obtained from ImportGenius, a trade platform. It was an exceptional amount of money for a small, obscure company.</p>
+  </div>
+
+  <!-- 칩 이동 경로 : 스크롤하면 Nvidia → Inspur → Megaspeed → Alibaba 경로가 그려짐 (section 높이 = 스크롤 길이) -->
+  <section class="route" style="height:460vh" aria-label="How Nvidia chips reach Chinese companies">
+    <div class="route-stage">
+      <svg class="route-svg" aria-hidden="true"></svg>
+      <div class="route-title">
+        <p class="kicker">The chip route</p>
+        <p class="route-head">How Nvidia chips reach<br>Chinese companies</p>
+      </div>
+      <p class="route-step"></p>
+      <p class="route-src">Source: New York Times reporting; trade records from ImportGenius</p>
+    </div>
+    <script type="application/json" id="route-data" data-own>
+{
+ "amount": 4.8,
+ "counterSub": "bought, June 2024–Feb. 2026",
+ "rel": "a close relationship",
+ "jensen": "Jensen Huang",
+ "alice": "Alice Huang",
+ "nodes": [
+  {
+   "name": "Nvidia",
+   "sub": [
+    "Santa Clara, Calif.",
+    "Designs the chips"
+   ],
+   "color": "green"
+  },
+  {
+   "name": "Inspur",
+   "sub": [
+    "American arm of a",
+    "Chinese server maker"
+   ],
+   "tag": "Parent blacklisted by U.S.",
+   "color": "white"
+  },
+  {
+   "name": "Megaspeed",
+   "sub": [
+    "Singapore, with a sister",
+    "company in Malaysia"
+   ],
+   "color": "white"
+  },
+  {
+   "name": "Alibaba",
+   "sub": [
+    "and other",
+    "Chinese companies"
+   ],
+   "color": "red"
+  },
+  {
+   "name": "China",
+   "sub": [
+    "Suspected illegal",
+    "route for some chips"
+   ],
+   "color": "red",
+   "dashed": true
+  }
+ ],
+ "steps": [
+  [
+   0,
+   "Nvidia designs the most advanced A.I. chips, and Washington restricts their sale to China."
+  ],
+  [
+   0.18,
+   "Megaspeed bought Nvidia chips from the American arm of Inspur, a Chinese server maker. The U.S. has blacklisted Inspur’s parent company."
+  ],
+  [
+   0.4,
+   "Megaspeed’s sister company in Malaysia bought at least $4.8 billion of equipment containing Nvidia chips — an exceptional sum for a small, obscure company."
+  ],
+  [
+   0.58,
+   "The chips stay in Southeast Asia. Megaspeed rents their computing power to Alibaba and other Chinese companies."
+  ],
+  [
+   0.73,
+   "Investigators suspect some of the chips are also finding their way into China illegally."
+  ],
+  [
+   0.87,
+   "And Megaspeed’s top executive, Alice Huang, had a close relationship with Nvidia’s chief, Jensen Huang."
+  ]
+ ]
+}
+</script>
+    <p class="sr-only">Nvidia chips were bought by Megaspeed from the American arm of Inspur, a Chinese server maker whose parent company is blacklisted by the U.S. Megaspeed’s sister company in Malaysia bought at least $4.8 billion of equipment with Nvidia chips between June 2024 and February 2026. Megaspeed rents that computing power to Alibaba and other Chinese companies, and investigators suspect some chips reach China illegally. Megaspeed’s executive, Alice Huang, had a close relationship with Nvidia’s chief, Jensen Huang.</p>
+  </section>
+
+  <div class="article-body">
+    <p>Nvidia and Megaspeed have continued to do business this year. The limited data available for most of this year shows that Megaspeed and its affiliates kept buying Nvidia products, often through intermediaries.</p>
+    <p>To prevent chips from being smuggled to China, Nvidia evaluates buyers before approving a chip purchase and sometimes checks later whether the buyer still has the chips. The company continues to list Megaspeed <span class="link">on its website</span> as a cloud partner. Megaspeed advertised the relationship as recently as this month. In a job ad, Megaspeed’s Indonesian branch called itself “a premier business partner of Nvidia.”</p>
+    <p>Megaspeed has continued serving its primary client, Alibaba, according to that person and other tech industry analysts.</p>
+
+    <p>In June 2024, just weeks before Megaspeed began its purchases, photos posted to LinkedIn showed Mr. Huang alongside Ms. Huang at a bar in Taipei following a local technology trade show. They drank whiskey with other A.I. executives.</p>
+  </div>
+
+  <!-- CHEAT 네온 : 문단이 화면에 들어오면 뒤에서 fade in → 반복 재생. 화면 밖으로 나가면 리셋 -->
+  <section class="neon-band" aria-label="CHEAT neon animation">
+    <video class="neon-video" src="images/cheat-neon.mp4" muted loop playsinline preload="auto"></video>
+    <div class="article-body">
+      <p>One year later, in May 2025, they were seen together again, <span class="link">leaving a restaurant in Taipei</span> after a business dinner with other A.I. suppliers. She waited behind Mr. Huang as he spoke to Taiwanese journalists outside the restaurant.</p>
+    </div>
+  </section>
+
+  <div class="article-body">
+    <p>Those details were described in a Times article last October. But the deeper intelligence involving Ms. Huang remained closely held inside the administration.</p>
+    <p>People with knowledge of the matter said U.S. agencies had been conducting electronic surveillance of Ms. Huang. That surveillance showed that she was in contact with an American citizen.</p>
+    <p data-neon-end>U.S. intelligence agencies generally cannot legally surveil American citizens without a court order. But when communications involving Americans turn up in surveillance, citizens can be identified to government agencies who can show a need for the information through a process known as unmasking. In this case, the unmasking process identified Mr. Huang as the U.S. citizen.</p>
+    <p>Before 2025, Mr. Huang seldom visited Washington and stayed out of politics.</p>
+    <p>But as the Trump administration was considering a ban on sales of Nvidia chips to China, Mr. Huang and his wife traveled to Mar-a-Lago, the president’s private club and residence in Florida, to meet with Mr. Trump at a high-end donors’ dinner and sell him on the idea of allowing chip companies to do business with Beijing.</p>
+    <p>At the event, according to people briefed on the discussion there, the Nvidia executive appeared to wow the president with his descriptions of his own rise.</p>
+    <p>Nvidia later donated at least $20 million to Mr. Trump’s ballroom fund, a person with knowledge of the matter said. The company also pledged to invest $500 billion on manufacturing in the United States.</p>
+    <p>And when the Chinese leader, Xi Jinping, visited the White House for a state dinner last month, Mr. Huang was at the head table.</p>
+    <p>Last year, Mr. Trump <span class="link">approved the sale</span> of an older generation of Nvidia chips to China in return for a cut of the revenue. As the president sought warmer ties with China ahead of his meeting with Mr. Xi, he <span class="link">entertained a push</span> by Mr. Huang to sell the Chinese even more powerful technology, rankling some administration officials and Republicans in Congress, before ultimately deciding against it.</p>
+    <p>People who have watched the two men interact say Mr. Trump has been won over by the lavish praise Mr. Huang has given the president in public, and his immense wealth and success.</p>
+    <p>It is not clear when Mr. Huang and Ms. Huang of Megaspeed first met. Before The Times reported last year on her role in purchasing Nvidia chips, Ms. Huang posted photos of herself with Mr. Huang on her social media feed, according to a person who viewed it.</p>
+    <p>Ms. Huang has a slim profile on the Chinese internet. She has described herself as Megaspeed’s chief executive, and the company listed her as its managing director for its first eight months before removing her from that role in its corporate paperwork. Megaspeed’s current director is from Singapore but has recently lived in Shanghai, according to business records and his social media accounts.</p>
+    <p>According to information posted online by a Chinese investment fund where Ms. Huang worked, she was formerly employed in China as a TV reporter, but The Times could not find any information to verify that. She later worked at several major Chinese banks, then joined a Shanghai-based fund, Hexi Capital, which has invested in a variety of semiconductor- and A.I.-related firms, according to WireScreen, a data platform.</p>
+    <p>According to tech investors familiar with the company, Ms. Huang and her associates bragged about her connections to Mr. Huang and used it to raise funds and promote their fast-expanding network of businesses, which has invested alongside the Chinese government in data centers around China. In Southeast Asia, Megaspeed has continued to pitch new data centers, hire employees and trumpet its close connections to Nvidia, according to industry analysts, online job posts and other records.</p>
+    <p>Megaspeed is pushing ahead with construction of a large data center in Johor, the Malaysian state across the border from Singapore, where new A.I. facilities have risen between palm oil plantations. In a stock filing last month, a Malaysian property developer said it had received the final payment for the 53-acre plot where a Megaspeed subsidiary has promised to build the data center.</p>
+    <p>When a Times journalist visited recently, rows of construction materials sat between the skeletal frames of partially built data centers. Outside the park, backhoe loaders dug into the reddish brown earth as workers installed concrete pipes.</p>
+    <p>The company had already secured the chips necessary for the build out, according to a person with knowledge of the plans.</p>
+  </div>
+
+
+  <footer class="end">
+    <!-- 기사 끝 기자 소개 -->
+    <p><strong>Jonathan Swan, Maggie Haberman, Ana Swanson, Paul Mozur, Tripp Mickle and Julian E. Barnes</strong> reported this article.</p>
+    <p>A visual redesign study of a New York Times article. Original text and photos © The New York Times.</p>
+  </footer>
+
+</article>
+
+<script src="script.js"></script>
+</body>
+</html>
